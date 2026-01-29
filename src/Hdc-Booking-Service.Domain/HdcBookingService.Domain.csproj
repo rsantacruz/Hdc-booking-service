@@ -4,10 +4,6 @@
     <ProjectReference Include="..\Hdc-Booking-Service.Shared\HdcBookingService.Shared.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Entities\" />
-  </ItemGroup>
-
   <PropertyGroup>
     <TargetFramework>net9.0</TargetFramework>
     <RootNamespace>Hdc_Booking_Service.Domain</RootNamespace>
