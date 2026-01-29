@@ -1,0 +1,139 @@
+########################################
+# GENERAL
+########################################
+*.log
+*.tmp
+*.temp
+*.swp
+*.bak
+*.orig
+*.old
+*.DS_Store
+Thumbs.db
+
+########################################
+# DOTNET / C#
+########################################
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]ny [Cc]PU/
+[Ll]og/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider / ReSharper
+.idea/
+*.sln.iml
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+.nuget.props
+.nuget.targets
+
+# ASP.NET Core
+appsettings.Development.json
+appsettings.Test.json
+appsettings.Local.json
+
+########################################
+# NODE / REACT
+########################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+.cache/
+.vite/
+
+########################################
+# DOCKER
+########################################
+docker-data/
+*.pid
+
+########################################
+# TERRAFORM
+########################################
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+terraform.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+########################################
+# AZURE / CLOUD SECRETS
+########################################
+*.pem
+*.pfx
+*.cer
+*.key
+secrets.json
+local.settings.json
+azuresettings.json
+
+########################################
+# ENV FILES (SECRETS)
+########################################
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+########################################
+# DATABASE
+########################################
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+########################################
+# TEST RESULTS
+########################################
+TestResults/
+coverage/
+*.trx
+*.coverage
+
+########################################
+# DOCUMENTATION BUILD
+########################################
+docs/_build/
+
+########################################
+# OS SPECIFIC
+########################################
+# Windows
+ehthumbs.db
+Desktop.ini
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
