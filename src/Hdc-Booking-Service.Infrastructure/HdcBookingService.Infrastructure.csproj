@@ -1,8 +1,8 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
-    <ProjectReference Include="..\Hdc-Booking-Service.Application\Hdc-Booking-Service.Application.csproj" />
-    <ProjectReference Include="..\Hdc-Booking-Service.Domain\Hdc-Booking-Service.Domain.csproj" />
+    <ProjectReference Include="..\Hdc-Booking-Service.Application\HdcBookingService.Application.csproj" />
+    <ProjectReference Include="..\Hdc-Booking-Service.Domain\HdcBookingService.Domain.csproj" />
   </ItemGroup>
 
   <PropertyGroup>
