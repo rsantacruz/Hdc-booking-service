@@ -1,0 +1,6 @@
+@Hdc_Booking_Service.API_HostAddress = http://localhost:5284
+
+GET {{Hdc_Booking_Service.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
