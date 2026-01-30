@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
-    <ProjectReference Include="..\Hdc-Booking-Service.Shared\Hdc-Booking-Service.Shared.csproj" />
+    <ProjectReference Include="..\Hdc-Booking-Service.Shared\HdcBookingService.Shared.csproj" />
   </ItemGroup>
 
   <PropertyGroup>
