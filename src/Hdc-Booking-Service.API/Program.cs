@@ -1,4 +1,5 @@
 using Hdc_Booking_Service.API.Services;
+using Hdc_Booking_Service.Application.Configuration;
 using Hdc_Booking_Service.Application.Interfaces.Tenancy;
 using Hdc_Booking_Service.Infrastructure;
 
@@ -11,9 +12,14 @@ builder.Services.AddControllers();
 
 builder.Services.AddHttpContextAccessor();
 builder.Services.AddScoped<ITenantContext, TenantContext>();
+builder.Services.Configure<DatabaseSettings>(builder.Configuration.GetSection("Database"));
+builder.Services.Configure<AppSettings>(builder.Configuration.GetSection("App"));
 builder.Services.AddInfrastructure(builder.Configuration);
 
 var app = builder.Build();
+
+var env = app.Environment.EnvironmentName;
+Console.WriteLine($"[HdcBookingService] Running in environment: {env}");
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
