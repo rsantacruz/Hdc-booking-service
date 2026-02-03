@@ -18,11 +18,14 @@ namespace Hdc_Booking_Service.Infrastructure
                 services.AddDbContext<AppDbContext>(options =>
                     options.UseInMemoryDatabase("HdcBookingService"));
             }
-            else
+            else if(provider == "SqlServer")
             {
                 var connectionString = configuration.GetConnectionString("DefaultConnection");
                 services.AddDbContext<AppDbContext>(options =>
                     options.UseSqlServer(connectionString));
+            } else
+            {
+                throw new InvalidOperationException($"Unsupported database provider: {provider}");
             }
 
             return services;
