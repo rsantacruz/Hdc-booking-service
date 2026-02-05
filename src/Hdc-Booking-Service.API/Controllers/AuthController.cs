@@ -8,7 +8,7 @@ namespace Hdc_Booking_Service.API.Controllers
     public class AuthController : ControllerBase
     {
         //Temporary endpoint to test hashing
-        [HttpPost("/hash-test")]
+        [HttpPost("hash-test")]
         public IActionResult HashTest([FromBody] string password)
         {
             var hash = PasswordHasher.HashPassword(password);

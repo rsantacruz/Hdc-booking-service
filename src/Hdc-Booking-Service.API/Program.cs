@@ -6,9 +6,7 @@ using Hdc_Booking_Service.Infrastructure.Security;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
-builder.Services.AddOpenApi();
+builder.Services.AddControllers();
 
 builder.Services.AddAuthentication("Bearer")
     .AddJwtBearer("Bearer", options =>
@@ -21,7 +19,6 @@ builder.Services.AddAuthentication("Bearer")
             ValidateAudience = true,
             ValidateLifetime = true,
             ValidateIssuerSigningKey = true,
-
             ValidIssuer = jwt["Issuer"],
             ValidAudience = jwt["Audience"],
             IssuerSigningKey = new Microsoft.IdentityModel.Tokens.SymmetricSecurityKey(
@@ -30,6 +27,7 @@ builder.Services.AddAuthentication("Bearer")
         };
     });
 
+builder.Services.AddAuthorization();
 
 builder.Services.AddHttpContextAccessor();
 
@@ -42,18 +40,9 @@ builder.Services.AddSingleton<JwtGenerator>();
 
 builder.Services.AddInfrastructure(builder.Configuration);
 
-builder.Services.AddControllers();
-
 var app = builder.Build();
 
-var env = app.Environment.EnvironmentName;
-Console.WriteLine($"[HdcBookingService] Running in environment: {env}");
-
-// Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
-{
-    app.MapOpenApi();
-}
+Console.WriteLine($"[HdcBookingService] Running in environment: {app.Environment.EnvironmentName}");
 
 app.UseHttpsRedirection();
 app.UseAuthentication();
